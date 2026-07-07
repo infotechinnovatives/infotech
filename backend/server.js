@@ -120,7 +120,7 @@ if (!mongoUri) {
 }
 
 mongoose.connect(mongoUri, { family: 4 })
-.then(() => console.log('MongoDB connected successfully to VELVORAX database'))
+.then(() => console.log('MongoDB connected successfully to INFOTECH database'))
 .catch(err => console.error('MongoDB connection error:', err));
 
 // Basic route
